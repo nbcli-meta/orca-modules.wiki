@@ -1,1 +1,3 @@
-&copy; 2020 Marcus A. Gordon. [ M ] Studio Compositions.
+
+
+&copy; 2020-2025 Marcus A. Gordon.
