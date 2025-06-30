@@ -1,1 +1,1 @@
-[vchg](../components/vchg.orca)
+[vchg](components/vchg.orca)
