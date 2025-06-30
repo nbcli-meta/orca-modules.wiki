@@ -1,1 +1,1 @@
-[vchg]([[ vchg.orca ]])
+[vchg](../components/vchg.orca)
