@@ -4,5 +4,5 @@ Patterns
 Compositions
 Comprovisations
 
-Example Patterns: [Trip Step](../modules/trip-step.orca)
+Example Patterns: [Trip Step](https://github.com/nbcli-meta/orca-modules/blob/master/modules/trip-step.orca)
 
